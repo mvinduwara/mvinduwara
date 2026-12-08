@@ -44,7 +44,7 @@
 <div align="center">
   <a href="https://www.linkedin.com/in/manilka-vinduwara-84358528a"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=flat-square" alt="LinkedIn"></a>
   <a href="mailto:dev.manilkavinduwara@gmail.com"><img src="https://img.shields.io/badge/Email-dev.manilkavinduwara%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://project-27hlh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://manilkavinduwara.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.instagram.com/manilka_vinduwara?igsh=MThsODBtMXdxc20xNQ%3D%3D&utm_source=qr"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.facebook.com/share/18FkfFXaJd/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
 </div>
