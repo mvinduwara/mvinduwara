@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&pause=1000&color=2C8EBB&center=true&vCenter=true&width=800&lines=Hi+there+👋,+I'm+Manilka+Vinduwara;Full-Stack+Software+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&lines=Hi+there+👋,+I'm+Manilka+Vinduwara;Full-Stack+Software+Engineer" alt="Typing SVG" />
 </div>
 
 <br>
 
-#### 👩‍💻 About Me
+#### 👩‍💻 Know Me
 
 <table>
   <tr>
@@ -26,7 +26,7 @@
 
 ---
 
-#### 💻 Technologies & Tools
+#### 💻 Technologies / Tools
 
 | Category | Technologies |
 | :--- | :--- |
