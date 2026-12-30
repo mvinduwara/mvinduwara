@@ -9,8 +9,10 @@
 <table>
   <tr>
     <td width="60%" valign="top">
-      <!-- <small>
-      I'm a <b>Full-Stack Software Engineer</b> with a passion for building scalable web applications, writing clean and maintainable code, and solving challenging problems. I enjoy working across the entire stack, from designing responsive front-end interfaces with React/Vue to building robust backend systems with Node.js, Laravel, or Spring Boot. I constantly explore new technologies and best practices to deliver high-quality solutions.-->
+      <small>
+      <!--
+      I'm a <b>Full-Stack Software Engineer</b> with a passion for building scalable web applications, writing clean and maintainable code, and solving challenging problems. I enjoy working across the entire stack, from designing responsive front-end interfaces with React/Vue to building robust backend systems with Node.js, Laravel, or Spring Boot. I constantly explore new technologies and best practices to deliver high-quality solutions.
+      -->
       <b>Currently Learning:</b> Expanding my expertise into Linux administration and cloud infrastructure (AWS, Google Cloud).<br>
       <b>Architecture Focus:</b> Containerization (Docker), CI/CD pipelines, and modern monorepos.<br>
       <b>Workflow:</b> Git-driven deployments, automated testing, and shell scripting.<br>
@@ -19,8 +21,8 @@
       <b>Education:</b> University of Birmingham / Java Institute For Advanced Technology
       </small>
     </td>
-   <td width="50%" align="center" valign="middle">
-      <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHlxYWNvdnAzMDNvcGw5bmFsdmloeWxzbzZkZW9iMGJ4eHBwbmNhdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bJ4TVNYNUympPgcpem/giphy.gif" alt="About Me GIF" width="100%" />
+    <td width="40%" valign="middle" align="center">
+      <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXk4ZTBuemZ3aGJyd3A1ZmJ5bXp4M2Nqa2dpMGtzenNvbGhieDhmbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" alt="Coding GIF" width="100%" />
     </td>
   </tr>
 </table>
